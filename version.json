@@ -1,1 +1,5 @@
-{"version":"3.6","zip":"https://raw.githubusercontent.com/maknoon-app/maknon-updates/main/web-3.6.zip","sha256":"d7c624f8f6f0a67e89918e44489ae298c1aff160ac7e27edcc445bc81dd2f64e"}
+{
+  "version": "4.0",
+  "zip": "https://raw.githubusercontent.com/maknoon-app/maknon-updates/main/web-4.0.zip",
+  "sha256": "c9f649c8e7896e31ead8ec2e701819cdc0781078632f36d45c0aac9728fedd69"
+}
