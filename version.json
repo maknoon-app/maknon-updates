@@ -1,7 +1,7 @@
 {
-  "version": "4.9",
-  "zip": "https://raw.githubusercontent.com/maknoon-app/maknon-updates/main/2-web-4.9.zip",
-  "sha256": "1139c1a42ab20e8cccb0eff9830a44d20579e1d656e2c335614587ea8a5dc71c",
+  "version": "4.10",
+  "zip": "https://raw.githubusercontent.com/maknoon-app/maknon-updates/main/1-web-4.10.zip",
+  "sha256": "f3ef1093918de48e69c3475c7e0bef68f12994edcf262f1beae8b2dee1abd5c6",
   "apk": "https://raw.githubusercontent.com/maknoon-app/maknon-updates/main/1-maknon.apk",
   "apkCode": 400013
 }
